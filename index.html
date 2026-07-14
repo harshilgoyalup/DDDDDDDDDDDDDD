@@ -12,16 +12,23 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#top">Skip to main content</a>
+
   <header class="site-header">
     <nav class="nav" aria-label="Primary navigation">
       <a class="logo" href="#top" aria-label="Harshil Goyal home">HG</a>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-menu">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a class="nav-cta" href="mailto:aurasharshil@gmail.com">Hire Me</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
     </nav>
   </header>
 
@@ -34,9 +41,10 @@
         <h1 id="hero-title">I build systems that<br>do the heavy lifting.</h1>
 
         <!-- Signature element: typewriter terminal -->
-        <div class="typewriter-wrap" aria-live="polite" aria-atomic="true">
+        <div class="typewriter-wrap">
           <span class="typewriter-prompt">~/harshil $</span>
-          <span id="typewriter-text"></span><span class="cursor" aria-hidden="true"></span>
+          <span id="typewriter-text" aria-hidden="true"></span><span class="cursor" aria-hidden="true"></span>
+          <span class="sr-only">Harshil builds CRM systems, AI assistants, WhatsApp automation, and reliable web apps.</span>
         </div>
 
         <p class="lead">
@@ -267,6 +275,22 @@
       }
     }
     setTimeout(type, 800);
+
+    // ── Mobile nav toggle ─────────────────────
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    const setMenu = (open) => {
+      navMenu.classList.toggle('open', open);
+      navToggle.classList.toggle('active', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    };
+    navToggle.addEventListener('click', () => setMenu(!navMenu.classList.contains('open')));
+    // Close after choosing a link, or on Escape
+    navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navMenu.classList.contains('open')) { setMenu(false); navToggle.focus(); }
+    });
 
     // ── Scroll reveal ─────────────────────────
     const reveals = document.querySelectorAll('.reveal');
