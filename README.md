@@ -1,62 +1,82 @@
 # 🚀 Built by Harshil Goyal
 
-<div align="center">
+Thank you for checking out this project!
 
-![Profile Views](https://komarev.com/ghpvc/?username=harshilgoyalup&style=for-the-badge&color=blue)
-![Made With Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)
-![AI Powered](https://img.shields.io/badge/AI-Powered-8A2BE2?style=for-the-badge)
+## 📦 Prerequisites
 
-### 💻 Built with passion, AI, and lots of coffee.
+Make sure you have the following installed:
 
-</div>
+- Node.js (v18 or later recommended)
+- npm (comes with Node.js)
 
----
+Check your installation:
 
-## 👨‍💻 Developer
-
-**Harshil Goyal**
-
-🚀 Student Developer | AI Enthusiast | Web Developer | Automation Builder
-
-- 🌐 GitHub: https://github.com/harshilgoyalup
-- 💼 Building AI-powered applications
-- 🤖 Exploring Generative AI & Automation
-- ⚡ Passionate about creating modern web experiences
+```bash
+node -v
+npm -v
+```
 
 ---
 
-## 🛠️ Tech Stack
+## ▶️ Run Locally
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,nextjs,nodejs,express,html,css,tailwind,git,github,vscode,mongodb,firebase,vercel" />
-</p>
+### 1. Clone the repository
+
+```bash
+git clone <repository-url>
+cd <project-folder>
+```
+
+### 2. Install dependencies
+
+Using **npm**:
+
+```bash
+npm install
+```
+
+Or using **npx** (if the project provides an NPX entry):
+
+```bash
+npx <package-name>
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+### 4. Build for production
+
+```bash
+npm run build
+```
+
+### 5. Start the production server
+
+```bash
+npm start
+```
 
 ---
 
-## ✨ About
+## ▶️ Run a Node.js App
 
-This project was designed and developed by **Harshil Goyal**.
+If the project uses a single Node entry file (such as `index.js`, `server.js`, or `app.js`), run:
 
-Every line of code reflects a passion for learning, building, and solving real-world problems using modern technologies and AI.
+```bash
+node index.js
+```
 
----
+or
 
-## ⭐ Support
-
-If you like this project:
-
-⭐ Star the repository
-
-🍴 Fork it
-
-📢 Share it with others
+```bash
+node server.js
+```
 
 ---
 
-<div align="center">
+## ❤️ Built by Harshil Goyal
 
-## ❤️ Built with dedication by **Harshil Goyal**
-
-*"Code. Learn. Build. Repeat."*
-
-</div>
+If you found this project helpful, consider giving it a ⭐.
